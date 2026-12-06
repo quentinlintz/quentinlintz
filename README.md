@@ -22,17 +22,18 @@ Outside of work I'm usually reading, playing guitar, or lifting. My listening la
 ### Currently Reading
 
 <!-- GOODREADS-CURRENTLY-READING:START -->
+- [Atonement](https://www.goodreads.com/review/show/9151256582), Ian McEwan
 - [Dilla Time: The Life and Afterlife of J Dilla, the Hip\-Hop Producer Who Reinvented Rhythm](https://www.goodreads.com/review/show/9136173089), Dan Charnas
 <!-- GOODREADS-CURRENTLY-READING:END -->
 
 ### Recently Read
 
 <!-- GOODREADS-READ:START -->
+- [The Great Gatsby](https://www.goodreads.com/review/show/9136536989), F\. Scott Fitzgerald ★★☆☆☆ (2.5/5)
 - [Lunch Poems](https://www.goodreads.com/review/show/9136533920), Frank O'Hara ★☆☆☆☆ (1/5)
 - [Giovanni’s Room](https://www.goodreads.com/review/show/9127565409), James Baldwin ★★★★☆ (4/5)
 - [Twenty Love Poems and a Song of Despair](https://www.goodreads.com/review/show/9126099348), Pablo Neruda ★★★★☆ (4/5)
 - [The Bell](https://www.goodreads.com/review/show/9100167550), Iris Murdoch ★★★★☆ (4/5)
-- [Designing Data\-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems](https://www.goodreads.com/review/show/8889919757), Martin Kleppmann ★★★★☆ (4.5/5)
 <!-- GOODREADS-READ:END -->
 
 ### On Repeat
