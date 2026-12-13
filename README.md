@@ -8,9 +8,9 @@ Outside of work I'm usually reading, playing guitar, or lifting. My listening la
 
 ### Currently Exploring
 
-- How to help a team do its best work as I grow from engineer into engineering leadership.
-- What makes data systems reliable, with DDIA open beside a project in Go.
-- How to turn a musical idea into a finished song.
+- How to help an engineering team do its best work
+- How a neural network can compute in an analog circuit
+- How to compose neo city pop with my band, Calliope
 
 ### Languages
 
@@ -37,6 +37,6 @@ Outside of work I'm usually reading, playing guitar, or lifting. My listening la
 
 ### On Repeat
 
-![Moonglow - Tatsuro Yamashita](./album.jpg)
+![ネオ - KIRINJI](./album.jpg)
 
-[Moonglow by Tatsuro Yamashita](https://www.youtube.com/watch?v=sF0jiSSLfP4&list=PLHzplZi9LQ3Q) is my favorite of his albums. The long guitar solo in "Hot Shot" is unforgettable, and "愛を描いて (Let's Kiss The Sun)" never fails to lift my mood 🌞 Most of the lyrics were written by Minako Yoshida. She also does background vocals on many of his albums. Her own albums are well worth a listen, too.
+[The Great Journey (feat. RHYMESTER) by KIRINJI](https://youtu.be/I4PqG85n7o4) is an incredible blend of hip-hop and J-Pop. RHYMESTER's precise rapping and Horigome's soaring refrain contrast wonderfully. The arpeggiated synth outro brings in some jazz-fusion vibes 🎹
