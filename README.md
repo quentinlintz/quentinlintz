@@ -28,7 +28,7 @@ Outside of work I'm usually reading, playing guitar, or lifting. My listening la
 ### Recently Read
 
 <!-- GOODREADS-READ:START -->
-- [Dilla Time: The Life and Afterlife of J Dilla, the Hip\-Hop Producer Who Reinvented Rhythm](https://www.goodreads.com/review/show/9136173089), Dan Charnas ★★★★★ (5/5)
+- [Dilla Time](https://www.goodreads.com/review/show/9136173089), Dan Charnas ★★★★★ (5/5)
 - [The Great Gatsby](https://www.goodreads.com/review/show/9136536989), F\. Scott Fitzgerald ★★☆☆☆ (2.5/5)
 - [Lunch Poems](https://www.goodreads.com/review/show/9136533920), Frank O'Hara ★☆☆☆☆ (1/5)
 - [Giovanni’s Room](https://www.goodreads.com/review/show/9127565409), James Baldwin ★★★★☆ (4/5)
